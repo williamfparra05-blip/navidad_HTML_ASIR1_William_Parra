@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Formulario</title>
+  <meta charset="UTF-8">
+</head>
+
+<body>
+
+<!-- EN ESTE ARCHIVO VEREMOS COMO SE CREA LOS DISTINTOS TIPOS DE FORMULARIOS SIGUIENDO LAS EXPLICACIONES DEL PDF GUIA, 
+ BASICAMENTE LO HAREMOS DE MANERA SENCILLA PERO QUE ABARQUE LA MAYORIA DE LAS FORMAS EN LAS QUE SE PUEDE HACER UN FORMULARIO -->
+
+<h1>Formulario de ejemplo</h1>
+
+<!-- FORMULARIO CON ENVÍO POR EMAIL -->
+<form action="mailto:correofalso123@gmail.com" method="post">
+
+<!-- AGRUPAMIENTO DE CONTROLES -->
+<fieldset>
+<legend>Datos personales</legend>
+
+<!-- LABEL + INPUT TYPE TEXT CON VALOR INICIAL -->
+<label>Nombre:</label>
+<input type="text" value="Will" ><br><br>
+
+<!-- INPUT TYPE PASSWORD CON MAXLENGTH -->
+<label>Contraseña:</label>
+<input type="password" maxlength="8" tabindex="2"><br><br>
+
+<!-- TEXTAREA -->
+<label>Comentario:</label><br>
+<textarea>Escribe aquí</textarea><br><br>
+
+<!-- INPUT TYPE RADIO -->
+<label>Género:</label><br>
+<input type="radio" name="g"> Hombre
+<input type="radio" name="g"> Mujer<br><br>
+
+<!-- INPUT TYPE CHECKBOX -->
+<label>Plataformas:</label><br>
+<input type="checkbox"> PC
+<input type="checkbox"> Consola<br><br>
+
+<!-- SELECT -->
+<label>Juego favorito:</label>
+<select>
+  <option>FIFA</option>
+  <option>GTA</option>
+</select><br><br>
+
+<!-- INPUT TYPE FILE -->
+<input type="file"><br><br>
+
+<!-- INPUT TYPE HIDDEN -->
+<input type="hidden" value="dato_oculto">
+
+<!-- BUTTON -->
+<button>Enviar</button>
+
+<!-- CONTROL DESHABILITADO -->
+<button disabled>Botón deshabilitado</button>
+
+</fieldset>
+</form>
+
+ <a href="./index_ActividadGeneral.html">Volver al índice</a>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+
+    <h1>Formularios</h1>
+    <p>wfpgl3@educa.madrid.org</p>
+    <hr>
+
+    <form action="#" method="POST">
+        <fieldset>
+            <legend>Datos personales</legend>
+            <label for="nombre">Nombre (requerido):</label><br>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+
+            <label for="edad">Edad (Solo debe aceptar un número):</label><br>
+            <input type="number" id="edad" name="edad" min="1" max="125" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"><br><br>
+
+            <label for="curso">Curso:</label><br>
+            <select id="curso" name="curso">
+                <option value="HTML_basico">HTML básico</option>
+            </select><br><br>
+            <label for="comentarios">Comentarios:</label><br>
+            <textarea id="comentarios" name="comentarios" rows="4" cols="50"></textarea><br><br>
+            <input type="submit" value="Enviar">
+        </fieldset><br>
+        <a href="../index.html">Volver al índice</a>
+        
+    </form>
+
+</body>
+</html>
